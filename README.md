@@ -20,4 +20,3 @@ Open to full-time web development roles and freelance projects.
 
 - **LinkedIn:** [linkedin.com/in/rohitkumar1172](https://www.linkedin.com/in/rohitkumar1172/)
 - **Email:** [rrajput1172@gmail.com](mailto:rrajput1172@gmail.com)
-- **Portfolio:** [rayqrohit.io](https://rayqrohit.io)
