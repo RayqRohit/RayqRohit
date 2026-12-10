@@ -28,15 +28,9 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,php,nodejs,mysql,mongodb,webflow,wordpress,figma,git&perline=13" alt="Technologies and Tools" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rayqrohit&theme=transparent&hide_border=false&border=30363D&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=9CA3AF&sideLabels=9CA3AF&stroke=1F2937" alt="rayqrohit" />
-</p>
-
 <p align="left">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=rayqrohit&theme=github-compact&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Graph"
-  />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rayqrohit&theme=transparent&hide_border=false&border=30363D&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=9CA3AF&sideLabels=9CA3AF&stroke=1F2937" height="195" alt="rayqrohit" />
+  &nbsp;
+  <img src="./assets/skills-radar.svg" height="195" alt="Skills Radar" />
 </p>
 
