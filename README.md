@@ -2,7 +2,7 @@
 
 # Hi, I'm Rohit Kumar
 
-#### Website Developer focused on building fast, clean, and reliable web experiences — from UI/UX to full-stack implementation.
+#### Website Developer focused on building fast, clean, and reliable web experiences - from UI/UX to full-stack implementation.
 
 - **Building:** Custom websites, SaaS products, and responsive web applications
 - **Stack:** Next.js, React, TypeScript, PHP, MySQL, MongoDB, Webflow & WordPress
