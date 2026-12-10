@@ -32,7 +32,11 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rayqrohit&theme=transparent&hide_border=false&border=30363D&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=9CA3AF&sideLabels=9CA3AF&stroke=1F2937" alt="rayqrohit" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rayqrohit&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=false&border_color=30363D&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
+<p align="left">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=rayqrohit&theme=github-compact&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
