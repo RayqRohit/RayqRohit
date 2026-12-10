@@ -29,6 +29,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rayqrohit&theme=transparent&hide_border=true&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=9CA3AF&sideLabels=9CA3AF&stroke=1F2937" alt="rayqrohit" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rayqrohit&theme=transparent&hide_border=false&border=30363D&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideNums=E5E7EB&currStreakNum=FFFFFF&dates=9CA3AF&sideLabels=9CA3AF&stroke=1F2937" alt="rayqrohit" />
 </p>
 
