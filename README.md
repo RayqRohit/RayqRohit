@@ -2,7 +2,7 @@
 
 # Hi, I'm Rohit Kumar
 
-#### Website Developer focused on building fast, clean, and reliable web experiences - from UI/UX to full-stack implementation.
+#### Website Developer — shipping clean UI, fast code, and reliable web apps.
 
 - **Building:** Custom websites, SaaS products, and responsive web applications
 - **Stack:** Next.js, React, TypeScript, PHP, MySQL, MongoDB, Webflow & WordPress
@@ -15,12 +15,3 @@
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/rohitkumar1172/) · [rrajput1172@gmail.com](mailto:rrajput1172@gmail.com)
-
-
-
-
-
-
-
-
-
