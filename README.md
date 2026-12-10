@@ -3,18 +3,18 @@
   <img src="https://user-images.githubusercontent.com/80781196/190216139-7697aa5a-c9a0-4bd6-80bf-3aca76a2e1c8.gif" width="100%" alt="Web Developer" />
 </div>
 
-<h1 align="center">Hi, I'm Rohit Kumar 👋</h1>
+<h1 align="left">Hi, I'm Rohit Kumar 👋</h1>
 
-<h3 align="center">Just a developer who loves making things for the web.</h3>
+<h3 align="left">Just a developer who loves making things for the web.</h3>
 
-<p align="center">
+<p align="left">
   I enjoy creating websites, experimenting with new technologies, and bringing ideas to life through code.
 </p>
 
-- **Building:** Websites, web applications & SaaS products
-- **Tech Stack:** React, Next.js, TypeScript, Node.js, PHP, MySQL & MongoDB
-- **Also Exploring:** Webflow, WordPress & UI/UX Design
-- **Open to:** Web Development Roles & Freelance Projects
+- **What I do:** Web Development | UI Engineering | Full-Stack Applications
+- **Tech Stack:** React, Next.js, TypeScript, Node.js, PHP, MongoDB & MySQL
+- **Currently:** Exploring modern technologies and building meaningful digital products.
+- **Open to:** Web Development Opportunities & Freelance Projects.
 
 <h2>Technologies & Tools</h2>
 
