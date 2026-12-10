@@ -1,7 +1,7 @@
 ### Hi, I'm Rohit Kumar
 **Website Developer**
 
-I design and build fast, user-focused websites and web applications — from clean UI to reliable backends.
+I design and build fast, user-focused websites and web applications - from clean UI to reliable backends.
 
 Open to full-time web development roles and freelance projects.
 
