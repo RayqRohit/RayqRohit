@@ -1,7 +1,7 @@
 
 [![MasterHead](https://user-images.githubusercontent.com/80781196/190216139-7697aa5a-c9a0-4bd6-80bf-3aca76a2e1c8.gif)](https://rayqrohit.io)
-<h1 align="center">Hi 👋, I'm Rohit Kumar</h1>
-<h3 align="center">Just a developer who loves making things for the web.</h3>
+<h1 align="left">Hi 👋, I'm Rohit Kumar</h1>
+<h3 align="left">Just a developer who loves making things for the web.</h3>
 
 <img align="right" alt="Coding" width="380" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/media/7ed7d5ca074b48b328150e5a231e8d1f.gif" />
 
