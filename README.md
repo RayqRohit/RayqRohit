@@ -12,8 +12,6 @@
     <a href="https://www.linkedin.com/in/rohitkumar1172/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" width="36" /></a>
     &nbsp;&nbsp;
     <a href="https://instagram.com/rayq_rohit" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="28" width="36" /></a>
-    &nbsp;&nbsp;
-    <a href="mailto:rrajput1172@gmail.com">rrajput1172@gmail.com</a>
   </p>
 
   <br/>
