@@ -1,5 +1,5 @@
 
-<img src="./banner.gif" width="100%" alt="Website Developer" />
+<img src="./banner-center.gif" width="100%" alt="Website Developer" />
 <h1 align="left">Hi 👋, I'm Rohit Kumar</h1>
 <h2 align="left">Just a developer who loves making things for the web.</h2>
 
