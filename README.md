@@ -3,20 +3,15 @@
 
   <h1>Hi, I'm Rohit Kumar</h1>
 
-  <p>
-    <strong>Just a developer who loves making things for the web.</strong><br/>
-    Web Development · UI Engineering · Full-Stack Applications · Open to Roles &amp; Freelance
-  </p>
+  <h3>Just a developer who loves making things for the web.</h3>
 
-  <p>
-    <a href="https://www.linkedin.com/in/rohitkumar1172/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" width="36" /></a>
-    &nbsp;&nbsp;
-    <a href="https://instagram.com/rayq_rohit" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="28" width="36" /></a>
-  </p>
+  <h4>
+    <code>Web Development</code> · <code>UI Engineering</code> · <code>Full-Stack Applications</code> · <code>Open to Roles &amp; Freelance</code>
+  </h4>
 
   <br/>
 
-  <h3>Technologies &amp; Tools</h3>
+  <h2>Technologies &amp; Tools</h2>
   <p>
     <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,php,nodejs,mysql,mongodb,webflow,wordpress,figma,git&perline=13" alt="Technologies and Tools" />
   </p>
