@@ -1,5 +1,5 @@
 
-[![MasterHead](https://user-images.githubusercontent.com/80781196/190216139-7697aa5a-c9a0-4bd6-80bf-3aca76a2e1c8.gif)](https://rayqrohit.io)
+<img src="./banner.gif" width="100%" alt="Website Developer" />
 <h1 align="left">Hi 👋, I'm Rohit Kumar</h1>
 <h2 align="left">Just a developer who loves making things for the web.</h2>
 
