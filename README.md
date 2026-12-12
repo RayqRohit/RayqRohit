@@ -5,10 +5,6 @@
 
   <h3>Just a developer who loves making things for the web.</h3>
 
-  <h4>
-    <code>Web Development</code> · <code>UI Engineering</code> · <code>Full-Stack Applications</code> · <code>Open to Roles &amp; Freelance</code>
-  </h4>
-
   <br/>
 
   <h2>Technologies &amp; Tools</h2>
